@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy — Paw Pairs | Chính sách quyền riêng tư</title>
+  <meta name="description" content="Official Privacy Policy for Paw Pairs — an offline single-player pet tile-matching puzzle game with zero data collection, zero ads, and zero tracking.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root {
+      --bg-cream: #F6EFE3;
+      --surface-ivory: #FFFDF9;
+      --accent-sage: #B3D8CC;
+      --accent-sage-deep: #6FA595;
+      --accent-coral: #AB392E;
+      --accent-coral-soft: #FDEAE7;
+      --text-primary: #3B2F2F;
+      --text-muted: #6E5D5B;
+      --border-soft: #E5DAC8;
+      --shadow-card: 0 8px 24px rgba(59, 47, 47, 0.07);
+      --radius-lg: 20px;
+      --radius-md: 12px;
+      --radius-pill: 999px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      overflow-wrap: anywhere;
+      margin: 0;
+      padding: 0;
+      background-color: var(--bg-cream);
+      background-image:
+        radial-gradient(circle at 12% 8%, rgba(179, 216, 204, 0.38) 0%, transparent 34%),
+        radial-gradient(circle at 88% 14%, rgba(242, 106, 91, 0.14) 0%, transparent 30%);
+      color: var(--text-primary);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      line-height: 1.65;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .container {
+      max-width: 820px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    header.hero {
+      background: var(--surface-ivory);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 32px 28px 26px;
+      box-shadow: var(--shadow-card);
+      position: relative;
+      overflow: hidden;
+    }
+
+    header.hero::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 8px;
+      background: linear-gradient(90deg, var(--accent-sage) 0%, var(--accent-coral) 100%);
+    }
+
+    .brand-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 14px;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--accent-sage);
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 6px 14px;
+      border-radius: var(--radius-pill);
+      letter-spacing: 0.02em;
+    }
+
+    .badge-dot {
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      background: var(--accent-coral);
+      display: inline-block;
+    }
+
+    .effective-date {
+      font-size: 0.88rem;
+      color: var(--text-muted);
+      font-weight: 600;
+    }
+
+    h1 {
+      margin: 6px 0 10px;
+      font-size: clamp(1.7rem, 3.6vw, 2.25rem);
+      line-height: 1.22;
+      color: var(--text-primary);
+    }
+
+    .subtitle {
+      margin: 0 0 20px;
+      color: var(--text-muted);
+      font-size: 1.02rem;
+    }
+
+    .summary-strip {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
+      gap: 10px;
+      margin: 18px 0 20px;
+    }
+
+    .pill-fact {
+      background: var(--bg-cream);
+      border: 1.5px solid var(--border-soft);
+      border-radius: var(--radius-md);
+      padding: 10px 14px;
+      font-size: 0.9rem;
+      font-weight: 600;
+    }
+
+    .pill-fact strong {
+      display: block;
+      color: var(--accent-coral);
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      margin-bottom: 2px;
+    }
+
+    .lang-switcher {
+      display: inline-flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      padding-top: 6px;
+    }
+
+    .lang-btn {
+      appearance: none;
+      border: 1.5px solid var(--border-soft);
+      background: var(--bg-cream);
+      color: var(--text-primary);
+      font-weight: 700;
+      font-size: 0.88rem;
+      padding: 8px 16px;
+      border-radius: var(--radius-pill);
+      cursor: pointer;
+      text-decoration: none;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+
+    .lang-btn:hover,
+    .lang-btn:focus-visible {
+      border-color: var(--accent-coral);
+      outline: none;
+    }
+
+    .lang-btn.active {
+      background: var(--accent-coral);
+      border-color: var(--accent-coral);
+      color: #FFFFFF;
+    }
+
+    section.policy-card {
+      margin-top: 26px;
+      background: var(--surface-ivory);
+      border: 2px solid var(--border-soft);
+      border-radius: var(--radius-lg);
+      padding: 28px 28px 32px;
+      box-shadow: var(--shadow-card);
+    }
+
+    section.policy-card.hidden {
+      display: none;
+    }
+
+    .lang-label {
+      display: inline-block;
+      background: var(--accent-coral-soft);
+      color: var(--accent-coral);
+      font-weight: 800;
+      font-size: 0.78rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 4px 12px;
+      border-radius: var(--radius-pill);
+      margin-bottom: 8px;
+    }
+
+    h2.section-heading {
+      margin: 4px 0 18px;
+      font-size: 1.45rem;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--accent-sage);
+    }
+
+    h3 {
+      margin: 22px 0 8px;
+      font-size: 1.1rem;
+      color: var(--text-primary);
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    h3::before {
+      content: "";
+      width: 10px;
+      height: 10px;
+      border-radius: 3px;
+      background: var(--accent-sage-deep);
+      flex-shrink: 0;
+    }
+
+    p {
+      margin: 0 0 12px;
+    }
+
+    ul {
+      margin: 0 0 14px;
+      padding-left: 22px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .highlight-box {
+      background: rgba(179, 216, 204, 0.25);
+      border-left: 4px solid var(--accent-sage-deep);
+      padding: 12px 16px;
+      border-radius: 0 var(--radius-md) var(--radius-md) 0;
+      margin: 14px 0;
+      font-size: 0.96rem;
+    }
+
+    a.mail-link {
+      color: var(--accent-coral);
+      font-weight: 700;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    code {
+      background: var(--bg-cream);
+      padding: 2px 6px;
+      border-radius: 6px;
+      font-size: 0.9em;
+      border: 1px solid var(--border-soft);
+    }
+
+    footer {
+      margin-top: 32px;
+      text-align: center;
+      color: var(--text-muted);
+      font-size: 0.88rem;
+    }
+
+    @media (max-width: 600px) {
+      .container {
+        padding: 18px 14px 48px;
+      }
+      header.hero,
+      section.policy-card {
+        padding: 22px 18px 24px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="brand-row">
+        <span class="badge"><span class="badge-dot"></span> Paw Pairs · Official Privacy Policy</span>
+        <span class="effective-date">Updated / Cập nhật 27-12-2026</span>
+      </div>
+      <h1>Privacy Policy / Chính sách quyền riêng tư</h1>
+      <p class="subtitle">
+        <strong>Paw Pairs</strong> works offline and saves your progress on your device. <span lang="vi">Trò chơi hoạt động ngoại tuyến và lưu tiến độ trên máy của bạn.</span>
+      </p>
+
+      <div class="summary-strip" aria-label="Privacy Summary">
+        <div class="pill-fact">
+          <strong>Data Collected</strong>
+          None
+        </div>
+        <div class="pill-fact">
+          <strong>Ads &amp; Trackers</strong>
+          None
+        </div>
+        <div class="pill-fact">
+          <strong>Network Access</strong>
+          Offline play
+        </div>
+        <div class="pill-fact">
+          <strong>Save Data</strong>
+          On your device
+        </div>
+      </div>
+
+      <nav class="lang-switcher" aria-label="Language filter">
+        <button type="button" class="lang-btn active" aria-pressed="true" data-filter="all" onclick="setLangFilter('all')">Bilingual (EN + VI)</button>
+        <button type="button" class="lang-btn" aria-pressed="false" data-filter="en" onclick="setLangFilter('en')">English Only</button>
+        <button type="button" class="lang-btn" lang="vi" aria-pressed="false" data-filter="vi" onclick="setLangFilter('vi')">Chỉ Tiếng Việt</button>
+      </nav>
+    </header>
+
+    <section id="policy-en" class="policy-card" lang="en">
+      <span class="lang-label">English</span>
+      <h2 class="section-heading">Privacy Policy for Paw Pairs</h2>
+      <p>This policy covers the offline puzzle game Paw Pairs (<code>com.pawpairs.game</code> on Android).</p>
+      <div class="highlight-box">
+        <strong>The game collects, shares and sells no personal data. You can play without an account or an internet connection.</strong>
+      </div>
+      <h3>What the game saves</h3>
+      <p>To let you resume play, Paw Pairs stores the following information in the app’s local storage on your device.</p>
+      <ul>
+        <li>Sound settings, tutorials you’ve seen, consecutive stage failures and your best Endless score.</li>
+        <li>Stars earned and progress through the stages.</li>
+        <li>Your current board, including remaining time on timed stages.</li>
+      </ul>
+      <h3>How to delete your progress</h3>
+      <p>Saved progress stays on your device until replaced or deleted. To remove all local game data on Android, clear the app’s storage in Settings or uninstall Paw Pairs. This will erase your progress. Your device’s backup and transfer settings may affect whether a copy can be restored.</p>
+      <h3>Network access and children’s privacy</h3>
+      <p>Paw Pairs does not request Android internet access or send game data to us or third parties. It has no ads, tracking tools or analytics services. The game does not collect personal information from any player, including children.</p>
+      <h3>Contact the developer</h3>
+      <p>For privacy questions, email <a class="mail-link" href="mailto:lecongtuananh993@gmail.com">lecongtuananh993@gmail.com</a>. If you choose to email us, we receive your address and message through email so we can respond. Please leave out sensitive information. You can use the same address to request deletion of your correspondence.</p>
+      <p>We will post any changes to this policy here and update the date above.</p>
+    </section>
+
+    <section id="policy-vi" class="policy-card" lang="vi">
+      <span class="lang-label">Tiếng Việt</span>
+      <h2 class="section-heading">Chính sách quyền riêng tư của Paw Pairs</h2>
+      <p>Chính sách này áp dụng cho trò chơi giải đố ngoại tuyến Paw Pairs (mã gói <code>com.pawpairs.game</code> trên Android).</p>
+      <div class="highlight-box">
+        <strong>Trò chơi không thu thập, chia sẻ hay bán dữ liệu cá nhân. Bạn có thể chơi mà không cần tài khoản hay kết nối mạng.</strong>
+      </div>
+      <h3>Thông tin trò chơi lưu trên máy</h3>
+      <p>Để bạn có thể chơi tiếp, Paw Pairs lưu các thông tin sau trong bộ nhớ ứng dụng trên thiết bị của bạn.</p>
+      <ul>
+        <li>Cài đặt âm thanh, hướng dẫn đã xem, số lần thua liên tiếp trong màn chơi và kỷ lục ở chế độ Endless.</li>
+        <li>Số sao đã đạt được và tiến độ qua các màn.</li>
+        <li>Bàn chơi hiện tại, bao gồm thời gian còn lại ở các màn có đếm giờ.</li>
+      </ul>
+      <h3>Cách xóa tiến độ</h3>
+      <p>Dữ liệu trên thiết bị được lưu đến khi bị ghi đè hoặc xóa. Trên Android, bạn có thể xóa toàn bộ dữ liệu của trò chơi trên máy bằng cách xóa bộ nhớ ứng dụng trong phần Cài đặt hoặc gỡ cài đặt Paw Pairs. Thao tác này sẽ xóa tiến độ của bạn. Khả năng khôi phục bản sao phụ thuộc vào cài đặt sao lưu và chuyển dữ liệu của thiết bị.</p>
+      <h3>Kết nối mạng và quyền riêng tư của trẻ em</h3>
+      <p>Paw Pairs không yêu cầu quyền truy cập Internet trên Android và không gửi dữ liệu trò chơi cho chúng tôi hay bên thứ ba. Trò chơi không có quảng cáo, công cụ theo dõi hay dịch vụ phân tích. Trò chơi không thu thập thông tin cá nhân của bất kỳ người chơi nào, kể cả trẻ em.</p>
+      <h3>Liên hệ với nhà phát triển</h3>
+      <p>Nếu có câu hỏi về quyền riêng tư, bạn có thể gửi thư đến <a class="mail-link" href="mailto:lecongtuananh993@gmail.com">lecongtuananh993@gmail.com</a>. Khi bạn chủ động gửi thư, chúng tôi nhận được địa chỉ email và nội dung thư để phản hồi. Vui lòng tránh gửi thông tin nhạy cảm. Bạn cũng có thể yêu cầu xóa thư trao đổi qua địa chỉ này.</p>
+      <p>Chúng tôi sẽ đăng mọi thay đổi của chính sách tại đây và cập nhật ngày ở đầu trang.</p>
+    </section>
+
+    <footer>
+      <p>&copy; 2026 Paw Pairs. Offline Pet Tile-Matching Puzzle Game · No ads · No tracking.</p>
+    </footer>
+  </div>
+
+  <script>
+    function setLangFilter(mode) {
+      var enCard = document.getElementById('policy-en');
+      var viCard = document.getElementById('policy-vi');
+      var buttons = document.querySelectorAll('.lang-btn');
+      enCard.classList.toggle('hidden', mode === 'vi');
+      viCard.classList.toggle('hidden', mode === 'en');
+      for (var i = 0; i < buttons.length; i++) {
+        var active = buttons[i].getAttribute('data-filter') === mode;
+        buttons[i].classList.toggle('active', active);
+        buttons[i].setAttribute('aria-pressed', String(active));
+      }
+    }
+  </script>
+</body>
+</html>
